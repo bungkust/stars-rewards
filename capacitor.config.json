@@ -7,7 +7,7 @@
       "launchShowDuration": 1500,
       "launchAutoHide": true,
       "launchFadeOutDuration": 500,
-      "backgroundColor": "#ffffffff",
+      "backgroundColor": "#1b7fdf",
       "androidSplashResourceName": "splash",
       "androidScaleType": "CENTER_CROP",
       "showSpinner": false,
